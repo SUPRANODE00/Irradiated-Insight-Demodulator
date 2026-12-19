@@ -1,0 +1,14 @@
+{
+  "name": "Irradiated-Insight-Demodulator",
+  "owner": "Erik Ivan Rivera, DBA D3M13N CAPSULECRAFT",
+  "version": "0.1.0",
+  "visibility": "PUBLIC",
+  "data_state": "SIMULATED",
+  "live_rf": "UNAVAILABLE",
+  "external_actions_enabled": false,
+  "physical_commands_enabled": false,
+  "automatic_deployment_enabled": false,
+  "human_approval_required": true,
+  "simulation_only": true,
+  "consent_first": true
+}
